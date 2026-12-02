@@ -48,3 +48,18 @@ Stand: 12.11.2026. Diese Datei hält Hintergrund, Entscheidungen und Ergebnis fe
 - **Benachrichtigungen** (z. B. bei Rückzug einer Zusage): vom Auftraggeber ausdrücklich nicht gewünscht.
 - Im echten Betrieb zu klären: Wer pflegt die Fahrzeugliste, wie lange dauern Termine (Demo: pauschal 2,5 Stunden Sperrzeit), was passiert bei Absagen.
 - Nicht auf einem echten iPhone getestet, nur im Browser mit Handy-Breite.
+
+## Angebot an den Inhaber Wetzlar (Stand 02.12.2026)
+- **Angeboten** (mündlich, Freundschaftspreis): Minimalversion wie diese Demo, mit gemeinsamer Datenbank, echten Logins und Terminpflege.
+  - Festpreis **500 bis 1.000 € einmalig**
+  - Wartung **50 bis 100 € pro Monat**
+- **Vorbehalt, klar kommuniziert:** Der Gesamtumfang ist noch nicht bekannt. Der Festpreis gilt nur für einen vorher schriftlich festgelegten Umfang.
+- **Vor einer Auftragsbestätigung festzulegen:**
+  - Genaue Funktionsliste
+  - Terminquelle: von Hand, Import oder Google Kalender (Kalender-Anbindung ist bisher ausgeschlossen)
+  - Fahrzeugliste für die Zwei-Personen-Regel: wer liefert und pflegt sie
+  - Anzahl Mitarbeiter, Logins und Rollen
+  - Änderungswünsche nach Abnahme: 80 €/h
+  - Datenschutz (AV-Vertrag), Hosting-Verantwortung, Laufzeit und Kündigungsfrist der Wartung
+  - Umsatzsteuer (Kleinunternehmer ja/nein)
+- **Interne Referenz (kein Angebotsbestandteil):** Kalkulation 40 h × 80 € = 3.200 €. Das Festpreisangebot entspricht 6 bis 12 h Gegenwert. Der Mehraufwand wäre nach Stundensatz abzurechnen, nicht im Festpreis enthalten.
